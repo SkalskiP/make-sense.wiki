@@ -1,6 +1,6 @@
 ## Road Map
 
-Our application is being actively developed. If you have an idea for a new functionality, please hit us on [Twitter][3] and [Gitter][5] or create an issue where you can describe your concept. In the meantime, see what improvements we are planning for you in the future.
+Our application is being actively developed. If you have an idea for a new functionality, please hit us on [Twitter][1] and [Gitter][2] or create an issue where you can describe your concept. In the meantime, see what improvements we are planning for you in the future.
 
 - [X] Export rect labels in Pascal VOC XML format
 - [X] Labelling objects using polygons 
@@ -19,3 +19,6 @@ Our application is being actively developed. If you have an idea for a new funct
 - [ ] OCR labelling
 - [ ] Integration with external storage - Amazon S3, Google Drive, Dropbox
 - [ ] Copy annotations from previous image into the next one
+
+[1]: https://twitter.com/PiotrSkalski92
+[2]: https://gitter.im/make-sense-ai/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link
