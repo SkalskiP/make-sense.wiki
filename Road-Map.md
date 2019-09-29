@@ -8,6 +8,7 @@ Our application is being actively developed. If you have an idea for a new funct
 - [X] Optimization of the process of loading photos from disk - queuing 
 - [X] Image zoom and pan
 - [X] Keyboard shortcuts to improve productivity 
+- [X] Automatic detection of objects in a photo - all you have to do is to label them 
 - [ ] Labelling objects using lines
 - [ ] Autofill in label selection dropdown
 - [ ] Export labels in COCO JSON format
@@ -15,7 +16,6 @@ Our application is being actively developed. If you have an idea for a new funct
 - [ ] Separate tab with settings
 - [ ] Support basic image operations like crop and resize
 - [ ] Converting video to image frames
-- [ ] Automatic detection of objects in a photo - all you have to do is to label them
 - [ ] OCR labelling
 - [ ] Integration with external storage - Amazon S3, Google Drive, Dropbox
 - [ ] Copy annotations from previous image into the next one
